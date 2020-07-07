@@ -2,7 +2,9 @@
 ==用户指引==
 ===接口url规范===
 *url必须带有版本号，如 https://xxx.com.cn/v0.1
-
+*url分页入参规范，如 https://xxx.com.cn/v0.1/api/users?page={page}&limit={limit}
+**page 分几页
+**limit 每页条数
 ===请求地址===
 ====本地环境：http://localhost:xx/v0.1====
 ====测试环境网关地址：https://xxx.com.cn/v0.1====
