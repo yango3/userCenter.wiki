@@ -35,7 +35,7 @@
 ====2.使用token调用接口示例(外部接口)====
 *请求类型 POST
 *接口描述 加入会议
-*请求示例url:https://cqt-edudevocp.linkclass.com.cn/edusdk/v0.1/api/meetings/402802816edf1e92016edf1e92e30000/actions/join
+*请求示例url:https://xxx.com/v0.1/api/meetings/402802816edf1e92016edf1e92e30000/actions/join
 *请求头部内容
 <pre>
 {
