@@ -76,12 +76,12 @@
 
 ===web页面===
 ===数据返回===
-====正常数据返回(http code 为200,201且"code": 0时)====
+====正常数据返回(http code 为200,201且"code": SUCCESS时)====
 *正常返回1
 <pre>
 {
     "data": [],
-    "code": 0,
+    "code": "SUCCESS",
     "msg": "操作成功"
 }
 </pre>
@@ -92,7 +92,7 @@
     "name": "小明",
 }
 </pre>
-====错误数据返回(http code 为200且"code": 1时)====
+====错误数据返回(http code 为200且"code": ERROR时)====
 <pre>
 {
     "data": null,
@@ -100,7 +100,7 @@
     "msg": "操作失败"
 }
 </pre>
-====异常返回(http code 为400+到500+时)====
+====异常返回(http code 为400+到499时)====
 <pre>
 {
     "code": "USER/INVALID_ARGUMENT",
