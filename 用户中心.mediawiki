@@ -69,8 +69,8 @@
         "id": "c2e022dc6edf4d25016edf4d25dc0000",
         "iqiyiUid": "linkcircle_c2e022dc6edf4d25016edf4d25dc0000"
     },
-    "resp_code": 0,
-    "resp_msg": "操作成功"
+    "code": 0,
+    "msg": "操作成功"
 }
 </pre>
 
@@ -81,8 +81,8 @@
 <pre>
 {
     "data": [],
-    "resp_code": 0,
-    "resp_msg": "操作成功"
+    "code": 0,
+    "msg": "操作成功"
 }
 </pre>
 *正常返回2
@@ -96,21 +96,21 @@
 <pre>
 {
     "data": null,
-    "resp_code": 1,
-    "resp_msg": "操作失败"
+    "code": 1,
+    "msg": "操作失败"
 }
 </pre>
 ====异常返回(http code 为400+到500+时)====
 <pre>
 {
-    "resp_code": "SDK/INVALID_ARGUMENT",
-    "resp_msg": "Full authentication is required to access this resource"
+    "code": "SDK/INVALID_ARGUMENT",
+    "msg": "Full authentication is required to access this resource"
 }
 </pre>
 <pre>
 {
-    "resp_code": "SDK/INVALID_ARGUMENT",
-    "resp_msg": "请求参数中无clientId信息"
+    "code": "SDK/INVALID_ARGUMENT",
+    "msg": "请求参数中无clientId信息"
 }
 </pre>
 ==错误code信息==
