@@ -284,7 +284,7 @@ KEY_VALUE_MISNATCH key value mismatch!
 **200 操作成功
 *响应示例
 <pre>
-"items":[
+"data":[
 {
 "id": "",--流水号 String
 "userId": "",--用户Id String
@@ -333,7 +333,7 @@ KEY_VALUE_MISNATCH key value mismatch!
 <pre>
 {
 
-"items":[
+"data":[
 {
 "id": "",--流水号 String
 "recordFileUrl": "",--课堂录制视频文件url地址 String
@@ -353,7 +353,7 @@ KEY_VALUE_MISNATCH key value mismatch!
 <pre>
 {
 
-"items":[
+"data":[
 {
 "msgId": "",--流水号 String
 "meeting_id": "",--会议id String
