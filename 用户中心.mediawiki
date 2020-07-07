@@ -1,8 +1,11 @@
 =用户中心SDK restApi=
 ==用户指引==
+===接口url规范===
+*url必须带有版本号，如 https://xxx.com.cn/v0.1
+
 ===请求地址===
 ====本地环境：http://localhost:xx/v0.1====
-====测试环境网关地址：https://xxx.com.cn====
+====测试环境网关地址：https://xxx.com.cn/v0.1====
 ====测试环境sdk地址：https://xxx.com.cn/edusdk/v0.1====
 ====线上环境：http://xx.cn/v0.1====
 ===token 的使用方法===
