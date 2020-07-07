@@ -76,7 +76,7 @@
 
 ===web页面===
 ===数据返回===
-====正常数据返回(http code 为200,201且"resp_code": 0时)====
+====正常数据返回(http code 为200,201且"code": 0时)====
 *正常返回1
 <pre>
 {
@@ -92,7 +92,7 @@
     "name": "小明",
 }
 </pre>
-====错误数据返回(http code 为200且"resp_code": 1时)====
+====错误数据返回(http code 为200且"code": 1时)====
 <pre>
 {
     "data": null,
@@ -273,8 +273,8 @@ KEY_VALUE_MISNATCH key value mismatch!
 <pre>
 {
     "data": "https://www.wushuihuashuai.com/402802816eb11194016eb1120de/xxx.html",
-    "resp_code": 0,
-    "resp_msg": "操作成功"
+    "code": 0,
+    "msg": "操作成功"
 }
 </pre>
 ===[GET]/v0.1/api/meetings/{meetingId}/users 获取会议人员名单(外部接口)===
@@ -405,8 +405,8 @@ KEY_VALUE_MISNATCH key value mismatch!
             "delFlag": 0
         }
     ],
-    "resp_code": 0,
-    "resp_msg": "操作成功"
+    "code": 0,
+    "msg": "操作成功"
 }
 </pre>
 
