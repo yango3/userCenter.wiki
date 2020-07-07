@@ -75,11 +75,19 @@
 ===web页面===
 ===数据返回===
 ====正常数据返回(http code 为200,201且"resp_code": 0时)====
+*正常返回1
 <pre>
 {
-    "data": null,
+    "data": [],
     "resp_code": 0,
     "resp_msg": "操作成功"
+}
+</pre>
+*正常返回2
+<pre>
+{
+    "userId": "uuid",
+    "name": "小明",
 }
 </pre>
 ====错误数据返回(http code 为200且"resp_code": 1时)====
