@@ -103,20 +103,20 @@
 ====异常返回(http code 为400+到500+时)====
 <pre>
 {
-    "code": "SDK/INVALID_ARGUMENT",
+    "code": "USER/INVALID_ARGUMENT",
     "msg": "Full authentication is required to access this resource"
 }
 </pre>
 <pre>
 {
-    "code": "SDK/INVALID_ARGUMENT",
+    "code": "USER/INVALID_ARGUMENT",
     "msg": "请求参数中无clientId信息"
 }
 </pre>
 ==错误code信息==
 <pre>
 {
-SDK/
+USER/
 INVALID_ARGUMENT 参数不正确
 DENTRY_ID_NOT_FOUND 文件没找到
 READ_FILE_FAILURE 读取文件失败
