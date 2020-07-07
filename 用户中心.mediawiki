@@ -93,13 +93,13 @@
 ====异常返回(http code 为400+到500+时)====
 <pre>
 {
-    "resp_code": "401",
+    "resp_code": "SDK/INVALID_ARGUMENT",
     "resp_msg": "Full authentication is required to access this resource"
 }
 </pre>
 <pre>
 {
-    "resp_code": 500,
+    "resp_code": "SDK/INVALID_ARGUMENT",
     "resp_msg": "请求参数中无clientId信息"
 }
 </pre>
