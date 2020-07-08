@@ -465,6 +465,45 @@ KEY_VALUE_MISNATCH key value mismatch!
 	}
 ]
 </pre>
+===[GET]/permissions/{roleId}/permissions 根据roleId获取对应的权限===
+*请求类型 GET
+*接口描述 根据roleId获取对应的权限
+*请求头部内容
+<pre>
+{
+"Authorization": "bearer access_token",--access_token   string 必填  
+}
+</pre>
+*请求url参数
+<pre>
+{
+"roleId": "",--roleId string 必填  
+}
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+[
+  {
+    "name": "删除菜单",
+    "checked": false,
+    "id": "1280808967687020545",
+    "open": true
+  },
+  {
+    "name": "删除文件",
+    "checked": false,
+    "id": "40",
+    "open": true
+  },
+  {
+    "name": "获取文件列表",
+    "checked": true,
+    "id": "39",
+    "open": true
+  }
+]
+</pre>
 ==/demo接口==
 
 ===[PATCH]/v0.1/api/meetings/{meetingId}/actions/end?userId={userId} 结束会议(内部接口)===
