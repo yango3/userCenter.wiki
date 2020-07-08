@@ -185,7 +185,7 @@ KEY_VALUE_MISNATCH key value mismatch!
 </pre>
 ==数据结构==
 ===USER 用户信息===
-==/认证接口==
+==/认证中心接口==
 ===[POST]/oauth/user/token 用户名密码获取token(外部接口)===
 *请求类型 POST
 *接口描述 用户名密码获取token
@@ -246,101 +246,56 @@ KEY_VALUE_MISNATCH key value mismatch!
   "scope": "app"
 }
 </pre>
-==/demo接口==
-===[POST]/v0.1/api/meetings 创建会议(外部接口)===
-*请求类型 POST
-*接口描述 创建会议
-*请求内容
-<pre>
-{
-"companyId": "",  --机构id string（60） （必填）
-"name": "",  --会议名称 string（32） （必填）
-"roomType": 0,  --课程模板类型(0互动、1直播、2双师课) int（必填）
-"beginTime": "",  --开始时间 格式如 "2019-11-25T11:44:14.000+0000" string（必填）
-"endTime": "",  --结束时间 格式如 "2019-11-25T11:44:14.000+0000" string（必填）
-"callBackUrl": "", --回调地址URL，主要用于教师、学生进入课堂、退出课堂、结束课程等消息通知 string（500）（非必填）
-"bgImgUrl": "",  --白板背景图片URL string（500）（非必填）
-"pptAnimation": [ URL,...],  --课件URL地址,json string(1000)（非必填）
-"preWarnTime": "",  -- 下课提前n分钟提醒，0表示不提醒，默认值为0 int（非必填）
-"isForceCheckOut": "",  --课程结束时间到是否强制退出，1为强制退出，0不强制退出，默认值为0 int（非必填）
-"logoutUrl": "",  --退出课堂时跳转页面Url地址 string(500)（必填）
-"isKeepImRecords": "",  --是否保存聊天记录 1保存  0不保存 默认值0 int（非必填）
-"isVideoSet": "",  --是否进行音视频设置，1为需要设置，0不要设置，默认值为0 int（非必填）
-"videoQuality": "",  --视频质量：0高清、1标清、2低清、3流畅。（避免繁琐设置，各等级质量预设好视频分辨率、码率、帧率）int（非必填）
-"audioQuality": "",  --音频质量：0标准品质、1高品质（避免繁琐设置，各等级质量预设好音频采样率、码率）int（非必填）
-"isMuteOnStart": "",  --是否进入时全体学生静音 1全体静音  0不全体静音，默认值为0 int（非必填）
-"isVPN": "",  --是否VPN加速，1为加速，0不加速，默认为0 int（非必填）
-"isAudioOnly": "",  --是否只听音频，1为只听音频，0为不只听音频，默认值为0 int（非必填）
-"isRecord": "",  --是否开启自动录制，1为自动录制，0为五自动录制，默认为0 int（非必填）
-"frameRate": "", --录制帧频，帧频越大越流畅，10~30直接的数字，默认为20 int(非必填)
-"water":{              -- string(1000)（非必填） 
-"text": "",  --文字水印 string（非必填）
-"textColor": "",  --文字水印颜色 string（非必填）
-"textFont": "",  --文字水印字体 string（非必填）
-"imgUrl": "",  --水印图片URL string（非必填）
-"transparence": "",  --水印图片透明度 string（非必填）
-"position": "",  ---水印位置：1左上角、2右上角、3左下角、4右下角、5中心点 string（非必填）
-},         
-"logo":{              --string(1000)（非必填） 
-"imgUrl": "",  --企业Logo图片URL string（非必填）
-"text": "",  --企业Logo文字 string（非必填）
-"textColor": "",  --企业Logo文字颜色 string（非必填）
-"textFont": "",  --企业Logo文字字体 string（非必填）
-},
-"users":[           --string(1000)（非必填）
-{
-"userId": "",   --用户Id string（必填）
-"role": "1",     -- 1 主持人 ，2观众 int（必填）
-"userName":"",   --用户名 string（必填）
-"header":"",     --用户头像 string（非必填）
-"param1":"",     --接入方自定义字段1 string（非必填） 
-"param2":""      --接入方自定义字段2 string（非必填）
-},...],
-"createBy":"", --创建人 String 必填
-"maxNum": "",  --会议限制最大人数 最多1000人 int（非必填）
-}
-</pre>
-*响应代码
-**200 操作成功
-*响应示例
-<pre>
-{
-"meetingId": "",--会议id流水号  string(64)
-}
-</pre>
-===[POST]/v0.1/api/meetings/{meetingId}/actions/join 加入会议(内部接口)===
-*请求类型 POST
-*接口描述 加入会议
+==/用户中心接口==
+===[GET]/users 用户查询列表===
+*请求类型 GET
+*接口描述 用户查询列表
 *url参数 
-**meetingId 会议id 必填
-*请求内容
-<pre>
-{
-"userId": "",    --用户ID （必填） String（64） 
-"companyId":"",  --机构ID （必填） String（64）
-"userName": "",  --用户名称  （必填）String（64）
-"language":1,    --当前用户语种1=中文，2=英语 （非必填）Int 选择范围1~2，默认值1
-"role": "1",     --用户角色1=主持人，2=观众，3=旁观者 （必填）Int 选择范围1~3
-"header":"",     --用户头像url地址 （非必填） String（255）
-"param1":"",     --接入方自定义字段1 （非必填）String（1000）
-"param2":""      --接入方自定义字段1 （非必填）String（1000）
-}
-</pre>
+**id
+**username
+**nickname
+**tenantId
+**type 
+**enabled
 *响应代码
 **200 操作成功
 *响应示例
 <pre>
 {
-"id": "",                  --平台会议用户ID String
-"meetingId": "",           --会议ID String
-"userId": "",              --第三方用户ID String
-"companyId":"",            --机构ID
-"iqiyiMeetId": "",         --iqiyi视频会议ID String
-"iqiyiUid": "",            --iqiyi 用户ID String
-"iqiyiUidPwd": "",         --iqiyi用户服务端密码 String
-"iqiyiClientUidPwd": "",   --iqiyi用户客户端密码 String
+  "count": 18,
+  "code": 0,
+  "data": [
+    {
+      "id": "1280687260586385409",
+      "username": "tester",
+      "password": "$2a$10$gQDsWw8tLX2XpaUQ0eTNS.9hqqJtzekRGGaOPg1cM4fE92PT/YN8C",
+      "nickname": "testerer",
+      "headImgUrl": null,
+      "phone": "18850403496",
+      "sex": 0,
+      "enabled": true,
+      "type": "BACKEND",
+      "createTime": "2020-07-08T02:16:52.000+0000",
+      "updateTime": "2020-07-08T03:16:58.000+0000",
+      "roles": [
+        {
+          "id": "3",
+          "code": "002",
+          "name": "普通用户",
+          "createTime": "2019-03-26T18:52:00.000+0000",
+          "updateTime": "2019-03-26T18:52:00.000+0000",
+          "userId": 1280687260586385400
+        }
+      ],
+      "roleId": null,
+      "oldPassword": null,
+      "newPassword": null
+    }
+  ]
 }
 </pre>
+==/demo接口==
+
 ===[PATCH]/v0.1/api/meetings/{meetingId}/actions/end?userId={userId} 结束会议(内部接口)===
 *请求类型 PATCH
 *接口描述 结束会议
