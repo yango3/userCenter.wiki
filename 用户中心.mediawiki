@@ -186,7 +186,7 @@ KEY_VALUE_MISNATCH key value mismatch!
 ==数据结构==
 ===USER 用户信息===
 ==/认证接口==
-====[POST]/oauth/user/token 用户名密码获取token(外部接口)====
+===[POST]/oauth/user/token 用户名密码获取token(外部接口)===
 *请求类型 POST
 *接口描述 用户名密码获取token
 *请求示例url:https://xxxx.com.cn/v0.1/api-auth/oauth/user/token
@@ -217,7 +217,7 @@ KEY_VALUE_MISNATCH key value mismatch!
     "scope": "all"
 }
 </pre>
-====[POST]/oauth/refresh/token access_token刷新token(外部接口)====
+===[POST]/oauth/refresh/token access_token刷新token(外部接口)===
 *请求类型 POST
 *接口描述 access_token刷新token
 *请求示例url:https://xxxx.com.cn/v0.1/api-auth/oauth/refresh/token
