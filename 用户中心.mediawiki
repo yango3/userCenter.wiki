@@ -294,6 +294,42 @@ KEY_VALUE_MISNATCH key value mismatch!
   ]
 }
 </pre>
+===[GET]/users/{id} 查询用户详情===
+*请求类型 GET
+*接口描述 查询用户详情
+*url参数 
+**id
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+    {
+      "id": "1280687260586385409",
+      "username": "tester",
+      "password": "$2a$10$gQDsWw8tLX2XpaUQ0eTNS.9hqqJtzekRGGaOPg1cM4fE92PT/YN8C",
+      "nickname": "testerer",
+      "headImgUrl": null,
+      "phone": "18850403496",
+      "sex": 0,
+      "enabled": true,
+      "type": "BACKEND",
+      "createTime": "2020-07-08T02:16:52.000+0000",
+      "updateTime": "2020-07-08T03:16:58.000+0000",
+      "roles": [
+        {
+          "id": "3",
+          "code": "002",
+          "name": "普通用户",
+          "createTime": "2019-03-26T18:52:00.000+0000",
+          "updateTime": "2019-03-26T18:52:00.000+0000",
+          "userId": 1280687260586385400
+        }
+      ],
+      "roleId": null,
+      "oldPassword": null,
+      "newPassword": null
+    }
+</pre>
 ===[GET]/users/current 根据access_token当前登录用户===
 *请求类型 GET
 *接口描述 根据access_token当前登录用户
