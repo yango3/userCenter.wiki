@@ -217,21 +217,46 @@ KEY_VALUE_MISNATCH key value mismatch!
     "scope": "all"
 }
 </pre>
-===[POST]/oauth/refresh/token accessToken刷新token(外部接口)===
+===[POST]/oauth/tokens/{token}/actions/refresh accessToken刷新token(外部接口)===
 *请求类型 POST
 *接口描述 accessToken刷新token
-*请求示例url:https://xxxx.com.cn/v0.1/api-auth/oauth/refresh/token
+*请求示例url:https://xxxx.com.cn/v0.1/api-auth//oauth/tokens/{token}/actions/refresh
 *请求头部内容
 <pre>
 {
-"clientId": "sdktest",--client_id   string 必填  
-"clientSecret": "sdktest"  --应用密钥  string 必填 
+"Authorization": "sdktest"
 }
 </pre>
 *请求json内容
 <pre>
 {
-"accessToken": "sdktest",--客户机构id   string 必填  
+}
+</pre>
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+  "accessToken": "d06aac0f-f2eb-4e38-9915-6d36fd419cb2",
+  "tokenType": "bearer",
+  "refreshToken": "69a86fae-446d-42a5-8e3d-db2363e1d0b8",
+  "expiresIn": 179999,
+  "scope": "app"
+}
+</pre>
+===[DELETE]/oauth/tokens/{token} 移除token(外部接口)===
+*请求类型 DELETE
+*接口描述 移除token
+*请求示例url:https://xxxx.com.cn/v0.1/api-auth/oauth/tokens/{token}
+*请求头部内容
+<pre>
+{
+"Authorization": "sdktest"
+}
+</pre>
+*请求json内容
+<pre>
+{
 }
 </pre>
 *响应代码
