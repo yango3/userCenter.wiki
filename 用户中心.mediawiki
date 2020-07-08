@@ -10,6 +10,7 @@
 ====测试环境网关地址：https://xxx.com.cn/v0.1====
 ====测试环境sdk地址：https://xxx.com.cn/edusdk/v0.1====
 ====线上环境：http://xx.cn/v0.1====
+===多租户支持，请求头部增加tenantId===
 ===token 的使用方法===
 ====[POST]/oauth/client/token/clientId 获取token(外部接口)====
 *请求类型 POST
@@ -364,9 +365,9 @@ KEY_VALUE_MISNATCH key value mismatch!
     }
     }
 </pre>
-===[GET]/users/current 根据access_token当前登录用户===
+===[GET]/users/current 根据access_token查询当前登录用户===
 *请求类型 GET
-*接口描述 根据access_token当前登录用户
+*接口描述 根据access_token查询当前登录用户
 *请求头部内容
 <pre>
 {
