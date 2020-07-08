@@ -414,6 +414,57 @@ KEY_VALUE_MISNATCH key value mismatch!
   "accountNonLocked": true
 }
 </pre>
+
+
+===[GET]/menus/current 查询当前用户菜单===
+*请求类型 GET
+*接口描述 查询当前用户菜单
+*请求头部内容
+<pre>
+{
+"Authorization": "bearer access_token",--access_token   string 必填  
+}
+</pre>
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+[
+	{
+		"createTime": "",
+		"css": "",
+		"hidden": true,
+		"id": 0,
+		"isMenu": 0,
+		"menuIds": [],
+		"name": "",
+		"parentId": 0,
+		"path": "",
+		"roleId": 0,
+		"sort": 0,
+		"subMenus": [
+			{
+				"createTime": "",
+				"css": "",
+				"hidden": true,
+				"id": 0,
+				"isMenu": 0,
+				"menuIds": [],
+				"name": "",
+				"parentId": 0,
+				"path": "",
+				"roleId": 0,
+				"sort": 0,
+				"subMenus": [],
+				"updateTime": "",
+				"url": ""
+			}
+		],
+		"updateTime": "",
+		"url": ""
+	}
+]
+</pre>
 ==/demo接口==
 
 ===[PATCH]/v0.1/api/meetings/{meetingId}/actions/end?userId={userId} 结束会议(内部接口)===
