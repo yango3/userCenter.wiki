@@ -194,14 +194,13 @@ KEY_VALUE_MISNATCH key value mismatch!
 <pre>
 {
 "clientId": "sdktest",--client_id   string 必填  
-"clientSecret": "sdktest"  --应用密钥  string 必填 
 }
 </pre>
 *请求json内容
 <pre>
 {
-"username": "sdktest",--客户机构id   string 必填  
-"password": "sdktest"  --应用密钥  string 必填
+"username": "sdktest",--用户名   string 必填  
+"password": "sdktest"  --密码  string 必填
 "tenantId": "sdktest"  --租户id  string 必填
 }
 </pre>
@@ -288,7 +287,6 @@ KEY_VALUE_MISNATCH key value mismatch!
 <pre>
 {
   "count": 18,
-  "code": 0,
   "data": [
     {
       "id": "1280687260586385409",
@@ -475,7 +473,9 @@ KEY_VALUE_MISNATCH key value mismatch!
 **200 操作成功
 *响应示例
 <pre>
-[
+{
+  "count": 18,
+  "data": [
 	{
 		"createTime": "",
 		"css": "",
@@ -510,6 +510,7 @@ KEY_VALUE_MISNATCH key value mismatch!
 		"url": ""
 	}
 ]
+}
 </pre>
 ===[GET]/permissions/{roleId}/permissions 根据roleId获取对应的权限===
 *请求类型 GET
@@ -530,12 +531,15 @@ KEY_VALUE_MISNATCH key value mismatch!
 **200 操作成功
 *响应示例
 <pre>
-[
+{
+  "count": 18,
+  "data": [
   {
     "name": "获取文件列表",
     "id": "39"
   }
-]
+  ]
+}
 </pre>
 
 
