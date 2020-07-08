@@ -217,6 +217,35 @@ KEY_VALUE_MISNATCH key value mismatch!
     "scope": "all"
 }
 </pre>
+====[POST]/oauth/refresh/token access_token刷新token(外部接口)====
+*请求类型 POST
+*接口描述 access_token刷新token
+*请求示例url:https://xxxx.com.cn/v0.1/api-auth/oauth/refresh/token
+*请求头部内容
+<pre>
+{
+"client_id": "sdktest",--client_id   string 必填  
+"client_secret": "sdktest"  --应用密钥  string 必填 
+}
+</pre>
+*请求json内容
+<pre>
+{
+"access_token": "sdktest",--客户机构id   string 必填  
+}
+</pre>
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+  "access_token": "d06aac0f-f2eb-4e38-9915-6d36fd419cb2",
+  "token_type": "bearer",
+  "refresh_token": "69a86fae-446d-42a5-8e3d-db2363e1d0b8",
+  "expires_in": 179999,
+  "scope": "app"
+}
+</pre>
 ==/demo接口==
 ===[POST]/v0.1/api/meetings 创建会议(外部接口)===
 *请求类型 POST
