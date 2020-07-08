@@ -328,6 +328,7 @@ KEY_VALUE_MISNATCH key value mismatch!
       "roleId": null,
       "oldPassword": null,
       "newPassword": null
+      "tenatId": "1",
       "extend":[{
         "id": null,
         "userId": null,
@@ -355,6 +356,7 @@ KEY_VALUE_MISNATCH key value mismatch!
 <pre>
 {
   "id": "1",
+  "tenatId": "1",
   "username": "admin",
   "password": "$2a$10$Wtw81uu43fGKw9lkOr1RAOTNWxQIZBsB3YDwc/5yDnr/yeG5x92EG",
   "nickname": "管理员",
@@ -421,7 +423,16 @@ KEY_VALUE_MISNATCH key value mismatch!
   ],
   "accountNonExpired": true,
   "credentialsNonExpired": true,
-  "accountNonLocked": true
+  "accountNonLocked": true,
+ "extend":[{
+        "id": null,
+        "userId": null,
+        "wechatOaOpenId": null,
+        "wechatMpOpenId": null,
+        "wechatOpUnionId": null,
+        "bindTime": null,
+        "unbindTime": null,
+      }]
 }
 </pre>
 
