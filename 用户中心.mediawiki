@@ -294,6 +294,90 @@ KEY_VALUE_MISNATCH key value mismatch!
   ]
 }
 </pre>
+===[GET]/users/current 根据access_token当前登录用户===
+*请求类型 GET
+*接口描述 根据access_token当前登录用户
+*请求头部内容
+<pre>
+{
+"Authorization": "bearer access_token",--access_token   string 必填  
+}
+</pre>
+*响应代码
+**200 操作成功
+*响应示例
+<pre>
+{
+  "id": "1",
+  "username": "admin",
+  "password": "$2a$10$Wtw81uu43fGKw9lkOr1RAOTNWxQIZBsB3YDwc/5yDnr/yeG5x92EG",
+  "nickname": "管理员",
+  "headImgUrl": "http://payo7kq4i.bkt.clouddn.com/耳机.jpg",
+  "phone": "13106975707",
+  "sex": 1,
+  "enabled": true,
+  "type": "BACKEND",
+  "createTime": "2017-11-17T08:56:59.000+0000",
+  "updateTime": "2018-09-14T19:12:44.000+0000",
+  "roles": null,
+  "roleId": null,
+  "oldPassword": null,
+  "newPassword": null,
+  "sysRoles": [
+    {
+      "id": "1",
+      "code": "ADMIN",
+      "name": "管理员",
+      "createTime": "2017-11-17T08:56:59.000+0000",
+      "updateTime": "2017-11-17T08:56:59.000+0000",
+      "userId": null
+    }
+  ],
+  "permissions": [
+    "permission:get/permissions/{roleId}/permissions",
+    "role:delete/roles/{id}",
+    "user:post/users/saveOrUpdate",
+    "role:get/roles",
+    "user:put/users/password",
+    "role:put/roles",
+    "menu:get/menus/tree",
+    "menu:get/menus/all",
+    "/permissions/{roleId}/permissions",
+    "/permissions/granted",
+    "client:post/clients",
+    "client:get/clients/{id}",
+    "user:get/users/{id}/roles",
+    "user:get/users/updateEnabled",
+    "role:post/roles",
+    "menu:get/menus/findAlls",
+    "role:get/roles/{id}/permissions",
+    "permission:put/permissions",
+    "permission:get/permissions",
+    "file:query",
+    "service:get/service/findOnes",
+    "user:put/users/me",
+    "user:post/users/{id}/roles",
+    "menu:post/menus",
+    "menu:get/menus/{roleId}/menus",
+    "client:get/clients",
+    "client:delete/clients",
+    "role:post/roles/{id}/permissions",
+    "user:post/users/exportUser",
+    "permission:delete/permissions/{id}",
+    "permission:post/permissions",
+    "menu:get/menus/current",
+    "menu:put/menus",
+    "user:get/users",
+    "menu:get/menus/findOnes",
+    "user:post/users/{id}/resetPassword",
+    "menu:post/menus/granted",
+    "service:get/service/findAlls"
+  ],
+  "accountNonExpired": true,
+  "credentialsNonExpired": true,
+  "accountNonLocked": true
+}
+</pre>
 ==/demo接口==
 
 ===[PATCH]/v0.1/api/meetings/{meetingId}/actions/end?userId={userId} 结束会议(内部接口)===
