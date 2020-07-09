@@ -466,10 +466,9 @@ KEY_VALUE_MISNATCH key value mismatch!
 		"id": 0,
 		"isMenu": 0,
 		"menuIds": [],
-		"name": "",
+		"name": "",--名称
 		"parentId": 0,
-		"path": "",
-		"roleId": 0,
+		"path": "",--菜单路径
 		"sort": 0,
 		"subMenus": [
 			{
@@ -482,15 +481,11 @@ KEY_VALUE_MISNATCH key value mismatch!
 				"name": "",
 				"parentId": 0,
 				"path": "",
-				"roleId": 0,
-				"sort": 0,
 				"subMenus": [],
-				"updateTime": "",
-				"url": ""
+				"updateTime": ""
 			}
 		],
-		"updateTime": "",
-		"url": ""
+		"updateTime": ""
 	}
 ]
 }
