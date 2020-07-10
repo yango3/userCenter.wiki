@@ -3,10 +3,10 @@
 ===接口url规范===
 *url必须带有版本号，如 https://xxx.com.cn/v0.1
 ===请求参数约定===
-*url分页入参规范，如 https://xxx.com.cn/v0.1/api/users?page={page}&limit={limit}&count={count}
+*url分页入参规范，如 https://xxx.com.cn/v0.1/api/users?page={page}&limit={limit}
 **page 当前页数
 **limit 每页条数
-**count 统计条数 1：统计，0：不统计
+
 *请求参数为数组时，参数命名为items，格式如：
 <pre>
 {
