@@ -5,6 +5,13 @@
 *url分页入参规范，如 https://xxx.com.cn/v0.1/api/users?page={page}&limit={limit}
 **page 当前页数
 **limit 每页条数
+===请求参数约定===
+*请求参数为数组时，参数命名为items，格式如：
+<pre>
+{
+items：[]
+}
+</pre>
 ===请求地址===
 ====本地环境：http://localhost:xx/v0.1====
 ====测试环境网关地址：https://xxx.com.cn/v0.1====
