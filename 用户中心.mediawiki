@@ -43,10 +43,10 @@ items：[]
     "scope": "all"
 }
 </pre>
-====[POST]/oauth/user/token 用户名密码获取token(外部接口)====
+====[POST]/oauth/users/tokens 用户名密码获取token(外部接口)====
 *请求类型 POST
 *接口描述 用户名密码获取token
-*请求示例url:https://xxxx.com.cn/v0.1/api-auth/oauth/user/token
+*请求示例url:https://xxxx.com.cn/v0.1/api-auth/oauth/users/tokens
 *请求头部内容
 <pre>
 {
