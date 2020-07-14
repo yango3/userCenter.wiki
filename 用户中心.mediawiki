@@ -210,11 +210,13 @@ KEY_VALUE_MISNATCH key value mismatch!
 *响应示例
 <pre>
 {
-    "accessToken": "58a08e1d-c7da-420c-8a7e-72895aa8bc66",
-    "tokenType": "bearer",
-    "refreshToken": "abf2653c-ff6b-45d4-b0e0-35725e6b85db",
-    "expiresIn": 16835,
-    "scope": "all"
+  "accessToken": "44dc72bd-98ab-40f0-850a-26ce2732e122",
+  "tokenType": "bearer",
+  "refreshToken": "e2759d37-797e-43af-b7c6-431d4e7871ab",
+  "expiresIn": 179999,
+  "scope": [
+    "app"
+  ]
 }
 </pre>
 ===[POST]/oauth/refresh/token?access_token={access_token}   accessToken刷新token(外部接口)===
@@ -237,11 +239,13 @@ KEY_VALUE_MISNATCH key value mismatch!
 *响应示例
 <pre>
 {
-  "accessToken": "d06aac0f-f2eb-4e38-9915-6d36fd419cb2",
+  "accessToken": "44dc72bd-98ab-40f0-850a-26ce2732e122",
   "tokenType": "bearer",
-  "refreshToken": "69a86fae-446d-42a5-8e3d-db2363e1d0b8",
+  "refreshToken": "e2759d37-797e-43af-b7c6-431d4e7871ab",
   "expiresIn": 179999,
-  "scope": "app"
+  "scope": [
+    "app"
+  ]
 }
 </pre>
 ===[POST]/oauth/remove/token?access_token={access_token} 移除token(外部接口)===
@@ -263,13 +267,7 @@ KEY_VALUE_MISNATCH key value mismatch!
 **200 操作成功
 *响应示例
 <pre>
-{
-  "accessToken": "d06aac0f-f2eb-4e38-9915-6d36fd419cb2",
-  "tokenType": "bearer",
-  "refreshToken": "69a86fae-446d-42a5-8e3d-db2363e1d0b8",
-  "expiresIn": 179999,
-  "scope": "app"
-}
+
 </pre>
 ==/用户中心接口==
 ===[GET]/users 用户查询列表===
