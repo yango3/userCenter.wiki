@@ -217,14 +217,14 @@ KEY_VALUE_MISNATCH key value mismatch!
     "scope": "all"
 }
 </pre>
-===[POST]/oauth/tokens/{token}/actions/refresh accessToken刷新token(外部接口)===
+===[POST]/oauth/refresh/token?access_token={access_token}   accessToken刷新token(外部接口)===
 *请求类型 POST
 *接口描述 accessToken刷新token
-*请求示例url:https://xxxx.com.cn/v0.1/api-auth//oauth/tokens/{token}/actions/refresh
-*请求头部内容
+*请求示例url:https://xxxx.com.cn/v0.1/api-auth/oauth/refresh/token
+*请求url参数
 <pre>
 {
-"Authorization": "sdktest"
+"access_token": "xxx"
 }
 </pre>
 *请求json内容
@@ -244,14 +244,14 @@ KEY_VALUE_MISNATCH key value mismatch!
   "scope": "app"
 }
 </pre>
-===[DELETE]/oauth/tokens/{token} 移除token(外部接口)===
-*请求类型 DELETE
+===[POST]/oauth/remove/token?access_token={access_token} 移除token(外部接口)===
+*请求类型 POST
 *接口描述 移除token
-*请求示例url:https://xxxx.com.cn/v0.1/api-auth/oauth/tokens/{token}
-*请求头部内容
+*请求示例url:https://xxxx.com.cn/v0.1/api-auth//oauth/remove/token?access_token={access_token}
+*请求url参数
 <pre>
 {
-"Authorization": "sdktest"
+"access_token": "xxx"
 }
 </pre>
 *请求json内容
