@@ -36,11 +36,13 @@ items：[]
 *响应示例
 <pre>
 {
-    "accessToken": "58a08e1d-c7da-420c-8a7e-72895aa8bc66",
-    "tokenType": "bearer",
-    "refreshToken": "abf2653c-ff6b-45d4-b0e0-35725e6b85db",
-    "expiresIn": 16835,
-    "scope": "all"
+  "accessToken": "44dc72bd-98ab-40f0-850a-26ce2732e122",
+  "tokenType": "bearer",
+  "refreshToken": "e2759d37-797e-43af-b7c6-431d4e7871ab",
+  "expiresIn": 179999,
+  "scope": [
+    "app"
+  ]
 }
 </pre>
 ====[POST]/oauth/users/tokens 用户名密码获取token(外部接口)====
@@ -67,11 +69,13 @@ items：[]
 *响应示例
 <pre>
 {
-    "accessToken": "58a08e1d-c7da-420c-8a7e-72895aa8bc66",
-    "tokenType": "bearer",
-    "refreshToken": "abf2653c-ff6b-45d4-b0e0-35725e6b85db",
-    "expiresIn": 16835,
-    "scope": "all"
+  "accessToken": "44dc72bd-98ab-40f0-850a-26ce2732e122",
+  "tokenType": "bearer",
+  "refreshToken": "e2759d37-797e-43af-b7c6-431d4e7871ab",
+  "expiresIn": 179999,
+  "scope": [
+    "app"
+  ]
 }
 </pre>
 ====使用token调用接口示例(外部接口)====
