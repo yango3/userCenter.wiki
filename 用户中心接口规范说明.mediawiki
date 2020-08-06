@@ -158,10 +158,11 @@ items：[]
 {
 USER/
 INVALID_ARGUMENT 参数不正确
-DENTRY_ID_NOT_FOUND 文件没找到
+EXIST 已存在
 READ_FILE_FAILURE 读取文件失败
 FILE_NOT_FOUND 文件没找到
 NOT_EXIST 不存在
+FAIL 失败
 
 }
 </pre>
