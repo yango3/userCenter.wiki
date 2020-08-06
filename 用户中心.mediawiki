@@ -122,7 +122,7 @@ items：[]
 
 ===web页面===
 ===数据返回===
-====正常数据返回(http code 为200,201时)====
+====正常数据返回(http code 为200时)====
 *正常返回1
 <pre>
 {
@@ -139,12 +139,14 @@ items：[]
 </pre>
 
 ====异常返回(http code 为400+到499时)====
+*code 规范 业务系统 如：USER 代表用户中心服务 错误代码：INVALID_ARGUMENT 参数不正确
 <pre>
 {
     "code": "USER/INVALID_ARGUMENT",
     "msg": "Full authentication is required to access this resource"
 }
 </pre>
+
 <pre>
 {
     "code": "USER/INVALID_ARGUMENT",
