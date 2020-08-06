@@ -166,7 +166,7 @@ NOT_EXIST 不存在
 }
 </pre>
 ==数据结构==
-===USER 用户信息===
+===USER 用户信息（demo）===
 ==/认证中心接口==
 ===[POST]/oauth/user/token 用户名密码获取token(外部接口)===
 *请求类型 POST
