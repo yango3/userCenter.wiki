@@ -1,4 +1,4 @@
-=用户中心restApi=
+=用户中心restApi规范说明=
 ==用户指引==
 ===接口url规范===
 *url必须带有版本号，如 https://xxx.com.cn/v0.1
