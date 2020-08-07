@@ -156,14 +156,16 @@ items：[]
 ==错误code信息==
 <pre>
 {
-USER/
+USER/  --业务系统code USER 用户中心  AUTH 认证中心 DATA 数据中心 网关公共业务的没有业务系统code
 INVALID_ARGUMENT 参数不正确
 EXIST 已存在
 READ_FILE_FAILURE 读取文件失败
 FILE_NOT_FOUND 文件没找到
 NOT_EXIST 不存在
 FAIL 失败
-
+BAD_CREDENTIALS 认证信息错误
+LOGIN_INFO_ERROR 未取到登录信息
+BIND_ERROR 绑定错误
 }
 </pre>
 ==数据结构==
