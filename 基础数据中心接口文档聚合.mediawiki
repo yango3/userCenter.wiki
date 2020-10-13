@@ -94,8 +94,7 @@ items：[]
 **200 操作成功
 *响应示例
 <pre>
-{
-    "data": {
+ {
         "iqiyiClientUidPwd": "0_linkcircle_c2e022dc6edf4d25016edf4d25dc0000_B6kanxxUzhKDJh0ScxXDdti+voE=",
         "meetingId": "402802816edf1e92016edf1e92e30000",
         "userName": "w",
@@ -113,10 +112,8 @@ items：[]
         "iqiyiMeetId": "911842488347",
         "id": "c2e022dc6edf4d25016edf4d25dc0000",
         "iqiyiUid": "linkcircle_c2e022dc6edf4d25016edf4d25dc0000"
-    },
-    "code": 0,
-    "msg": "操作成功"
-}
+    }
+
 </pre>
 
 ===web页面===
@@ -535,8 +532,6 @@ BIND_ERROR 绑定错误
 <pre>
 {
     "data": "https://www.wushuihuashuai.com/402802816eb11194016eb1120de/xxx.html",
-    "code": 0,
-    "msg": "操作成功"
 }
 </pre>
 
