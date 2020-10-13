@@ -135,7 +135,7 @@ items：[]
 </pre>
 
 ====异常返回(http code 为400+到499时)====
-*code 规范 业务系统 如：USER 代表用户中心服务 错误代码：INVALID_ARGUMENT 参数不正确
+*json resp_code 规范 业务系统 如：USER 代表用户中心服务 错误代码：INVALID_ARGUMENT 参数不正确
 <pre>
 {
     "resp_code": "USER/INVALID_ARGUMENT",
