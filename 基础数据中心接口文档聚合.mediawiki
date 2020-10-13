@@ -141,15 +141,15 @@ items：[]
 *code 规范 业务系统 如：USER 代表用户中心服务 错误代码：INVALID_ARGUMENT 参数不正确
 <pre>
 {
-    "code": "USER/INVALID_ARGUMENT",
-    "msg": "Full authentication is required to access this resource"
+    "resp_code": "USER/INVALID_ARGUMENT",
+    "resp_msg": "Full authentication is required to access this resource"
 }
 </pre>
 
 <pre>
 {
-    "code": "USER/INVALID_ARGUMENT",
-    "msg": "请求参数中无clientId信息"
+    "resp_code": "USER/INVALID_ARGUMENT",
+    "resp_msg": "请求参数中无clientId信息"
 }
 </pre>
 ==错误code信息==
