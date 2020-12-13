@@ -89,7 +89,7 @@ raise_hands:举手
 {
 "dataContent":{
 "msgType":"command", -- '消息类型',
-"contentType":"text",--内容类型（1-文本，2-图文，3音频，4-视频，5-外链）
+"contentType":"text",--内容类型
 "msgContent":"speak", --'内容',
 "sendToGroup":"13",--分组id
 "sendBy":"ff80808164d0400b0164d06cf39c003b",  --消息发送者id
