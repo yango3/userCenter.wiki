@@ -30,7 +30,7 @@
 <pre>
 nospeak:禁言
 speak:允许发言
-forceleft :强制退出
+force_leave :强制退出
 nochat :禁止聊天
 chat :允许聊天
 onlone :用户上线
