@@ -6,7 +6,7 @@
 "type":"",--由客户端发出 - 协议类型：发送通用数据（注意：此事件一定要与服务端protocal-type.js中定义的保持一致！
 "from":"",  --“消息发送者uid”
 "to":"",--消息接收者uid
-"dataContent":dataContent  --要发送的数据内容
+"imBody":imBody--要发送的数据内容
 "id":"", --uuid生成， uuid对象由uuid.js文件中代码定义，
 "typeu":"", --应用层专用字段——用于应用层存放聊天、推送等场景下的消息类型。注意：此值为-1时表示未定义。MobileIMSDK_Web框架中，本字段为保留字段，不参与框架的核心算法，专留用应用层自行定义和使用。
 "msgTime":""  --消息的发出时间，本字段目前用于聊天消息记录时，可为空
@@ -43,7 +43,7 @@ raise_hands:举手
 ===恢复聊天===
 <pre>
 {
-"dataContent":{"msgType":"command","contentType":"text","msgContent":"chat","sendToGroup":"13","sendBy":"ff80808164d0400b0164d06cf39c003b","sendToUser":"0"},
+"imBody":{"msgType":"command","contentType":"text","msgContent":"chat","sendToGroup":"13","sendBy":"ff80808164d0400b0164d06cf39c003b","sendToUser":"0"},
 "id":"e9451620-93db-11e8-ada1-fb949e59e0d6", --uuid生成， uuid对象由uuid.js文件中代码定义
 "type":"2",--由客户端发出 - 协议类型：发送通用数据（注意：此事件一定要与服务端protocal-type.js中定义的保持一致！
 "from":"ff80808164d0400b0164d06cf39c003b",  --“消息发送者uid”
@@ -55,7 +55,7 @@ raise_hands:举手
 ===禁止聊天===
 <pre>
 {
-"dataContent":{"msgType":"command","contentType":"text","msgContent":"nochat","sendToGroup":"13","sendBy":"ff80808164d0400b0164d06cf39c003b","sendToUser":"0"},
+"imBody":{"msgType":"command","contentType":"text","msgContent":"nochat","sendToGroup":"13","sendBy":"ff80808164d0400b0164d06cf39c003b","sendToUser":"0"},
 "id":"5996e380-93d8-11e8-ada1-fb949e59e0d6", 
 "type":"2",--由客户端发出 - 协议类型：发送通用数据（注意：此事件一定要与服务端protocal-type.js中定义的保持一致！
 "from":"ff80808164d0400b0164d06cf39c003b",  --“消息发送者uid”
@@ -67,7 +67,7 @@ raise_hands:举手
 ===全员静音===
 <pre>
 {
-"dataContent":{
+"imBody":{
 "msgType":"command", -- '消息类型（p2p-单聊消息，group-群聊消息，group_notice-群公告，sys_notice-系统消息，command-系统指令）',
 "contentType":"text",--内容类型
 "msgContent":"mute", --'内容',
@@ -87,7 +87,7 @@ raise_hands:举手
 ===全员语音示例===
 <pre>
 {
-"dataContent":{
+"imBody":{
 "msgType":"command", -- '消息类型',
 "contentType":"text",--内容类型
 "msgContent":"speak", --'内容',
