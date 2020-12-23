@@ -39,7 +39,11 @@ mute:全员静音
 speak :全员语音
 raise_hands:举手
 </pre>
-
+===上下线状态===
+<pre>
+onlone :用户上线
+offlone :用户离线
+</pre>
 ===恢复聊天===
 <pre>
 {
