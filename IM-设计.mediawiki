@@ -28,13 +28,11 @@
 
 ===系统指令===
 <pre>
-nospeak:禁言
+shutup:禁言
 speak:允许发言
 force_leave :强制退出
-nochat :禁止聊天
-chat :允许聊天
-mute:全员静音
-speak :全员语音
+all_chat :允许聊天
+all_mute:全员静音
 raise_hands:举手
 </pre>
 ===上下线状态===
