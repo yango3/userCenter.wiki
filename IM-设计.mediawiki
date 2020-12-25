@@ -36,7 +36,7 @@
 *all_chat :允许聊天
 *all_mute:全员静音
 *raise_hands:举手
-*del_msg:删除留言 
+*del_msg:删除/撤回聊天记录
 <pre>
 {"name":"del_msg","params":"{"id":xxx}"}
 </pre>
