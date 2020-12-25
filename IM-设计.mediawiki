@@ -31,7 +31,7 @@
 *shut_up:禁言
 {"name":"shut_up"}
 *speak:允许发言
-{"name":"speak"}
+{"name":"speak"，"params":"{"to":xxx}"}
 *force_leave :强制退出
 *all_chat :允许聊天
 *all_mute:全员静音
