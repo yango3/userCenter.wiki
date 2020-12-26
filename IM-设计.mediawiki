@@ -49,8 +49,9 @@ offlone :用户离线
 
 ===恢复聊天===
 <pre>
+//正确的禁言、允许发言格式
 {
-"imBody":{"msgType":"command","contentType":"text","msgContent":"chat","sendToGroup":"13","sendBy":"ff80808164d0400b0164d06cf39c003b","sendToUser":"0"},
+"imBody":{"msgType":"group","contentType":"command","msgContent":"{\"name\":\"speak\",\"params\":{\"to\":\"GID_student@@@002\"}}","groupId":"123456","fromUserId":"GID_student@@@teacher002","toUserId":"0"}，
 "id":"e9451620-93db-11e8-ada1-fb949e59e0d6", --uuid生成， uuid对象由uuid.js文件中代码定义
 "type":"2",--由客户端发出 - 协议类型：发送通用数据（注意：此事件一定要与服务端protocal-type.js中定义的保持一致！
 "from":"ff80808164d0400b0164d06cf39c003b",  --“消息发送者uid”
@@ -63,7 +64,7 @@ offlone :用户离线
 ===禁止聊天===
 <pre>
 {
-"imBody":{"msgType":"command","contentType":"text","msgContent":"nochat","sendToGroup":"13","sendBy":"ff80808164d0400b0164d06cf39c003b","sendToUser":"0"},
+"imBody":{"msgType":"group","contentType":"command","msgContent":"{\"name\":\"shut_up\",\"params\":{\"to\":\"GID_student@@@002\"}}","groupId":"123456","fromUserId":"GID_student@@@teacher002","toUserId":"0"},
 "id":"5996e380-93d8-11e8-ada1-fb949e59e0d6", 
 "type":"2",--由客户端发出 - 协议类型：发送通用数据（注意：此事件一定要与服务端protocal-type.js中定义的保持一致！
 "from":"ff80808164d0400b0164d06cf39c003b",  --“消息发送者uid”
