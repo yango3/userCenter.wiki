@@ -18,7 +18,7 @@
 <pre>
 {
 "msgType":"", -- '消息类型（P2P-单聊消息，GROUP-群聊消息，GROUP_NOTICE-群公告，SYS_NOTICE-系统消息，SYS_COMMAND-系统指令，STATUS_MESSAGE-用户上下线）',
-"contentType":"",--内容类型（TEXT-文本，COMMAND-指令,IMAGE_TEXT-图文， VOICE-音频，VIDEO-视频，EXTERNAL_LINK-外链）
+"contentType":"",--内容类型（TEXT-文本，COMMAND-指令,IMAGE_TEXT-图文， VOICE-音频，VIDEO-视频，EXTERNAL_LINK-外链,STATUS_MESSAGE-用户上下线）
 "msgContent":"", --'内容',当contenttype是command-指令时 格式为{"Name":"指令名称","Params":"{"A":"123","B":"234"}"} 指令名称查看指令项
 "groupId":"",--分组id
 "fromUserId":"",  --消息发送者id
