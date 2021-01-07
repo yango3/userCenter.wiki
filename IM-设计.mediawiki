@@ -29,9 +29,9 @@
 ===指令===
 
 *SHUT_UP:禁言
-{"name":"shut_up","params":"{"to":"xxx"}"}
+{"name":"SHUT_UP","params":"{"to":"xxx"}"}
 *SPEAK:允许发言
-{"name":"speak"，"params":"{"to":"xxx"}"}
+{"name":"SPEAK"，"params":"{"to":"xxx"}"}
 *FORCE_LEAVE :强制退出
 *ALL_CHAT :允许聊天
 *ALL_MUTE:全员静音
