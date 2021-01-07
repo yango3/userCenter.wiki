@@ -43,8 +43,8 @@
 
 ===上下线状态===
 <pre>
-onlone :用户上线
-offlone :用户离线
+ONLONE :用户上线
+OFFLONE :用户离线
 </pre>
 
 ===恢复聊天===
