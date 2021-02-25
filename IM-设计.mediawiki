@@ -23,6 +23,9 @@
 "groupId":"",--分组id
 "fromUserId":"",  --消息发送者id
 "toUserId":""  --消息接收者id
+"header":""  --头像url
+"nickName":""  --昵称
+"role":""  --角色
 }
 </pre>
 
