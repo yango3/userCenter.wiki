@@ -43,11 +43,18 @@
 <pre>
 {"name":"DEL_MSG","params":"{"id":"xxx"}"}
 </pre>
-
+*ONLINE :用户上线
+<pre>
+{"name":"ONLINE ","params":"{"id":"xxx"}"}
+</pre>
+*OFFLINE :用户离线
+<pre>
+{"name":"OFFLINE","params":"{"id":"xxx"}"}
+</pre>
 ===上下线状态===
 <pre>
-ONLONE :用户上线
-OFFLONE :用户离线
+ONLINE :用户上线
+OFFLINE :用户离线
 </pre>
 
 ===恢复聊天===
